@@ -1,7 +1,10 @@
-# Pixelated LCD Shader for Metrostroi Trains
+# Pixelated LCD Shader for Metrostroi Trains [No MEL Version]
 
 ## [Used Pixelated library](https://github.com/SmileDoge/pixelated_lcd)
-## Also needed [MEL](https://github.com/MetrostroiExtensions/MetrostroiExtensions) library
+
+
+> [!CAUTION]
+> If you have installed MEL, please use the main branch!!!
 
 ## Preview
 
